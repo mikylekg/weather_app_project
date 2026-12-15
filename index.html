@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- Import Google Icons -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search,location_on,water_drop,air"
+    />
+
+    <title>Weather App</title>
+  </head>
+  <body>
+    <main class="container-main">
+      <header class="container-input">
+        <input class="input-region" type="text" placeholder="Search region" />
+        <button class="btn-search">
+          <span class="material-symbols-outlined"> search </span>
+        </button>
+      </header>
+
+      <section class="info-weather" style="display: none">
+        <div class="container-location-data">
+          <div class="location">
+            <span class="material-symbols-outlined"> location_on </span>
+            <h4 class="txt-region">Region</h4>
+          </div>
+          <h5 class="txt-current-data txt-normal">Wed, 07 Aug</h5>
+        </div>
+
+        <div class="container-weather-summary">
+          <img src="assets/weather/clouds.svg" class="img-weather-summary" />
+          <div class="info-weather-summary">
+            <h1 class="txt-tempurature">29&deg;C</h1>
+            <h3 class="txt-condition txt-normal">Clouds</h3>
+          </div>
+        </div>
+
+        <div class="container-weather-conditions">
+          <div class="item-condition">
+            <span class="material-symbols-outlined"> water_drop </span>
+            <div class="info-condition">
+              <h5 class="txt-normal">Humidity</h5>
+              <h5 class="txt-humidity-value">55%</h5>
+            </div>
+          </div>
+          <div class="item-condition">
+            <span class="material-symbols-outlined"> air </span>
+            <div class="info-condition">
+              <h5 class="txt-normal">Wind Speed</h5>
+              <h5 class="txt-wind-value">2 M/s</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="container-forecast-items">
+          <div class="item-forecast">
+            <h5 class="item-forecast-date txt-normal">05 Aug</h5>
+            <img
+              src="assets/weather/thunderstorm.svg"
+              class="item-forecast-img"
+            />
+            <h5 class="item-forcast-tempurature">29&deg;C</h5>
+          </div>
+          <div class="item-forecast">
+            <h5 class="item-forecast-date txt-normal">05 Aug</h5>
+            <img
+              src="assets/weather/thunderstorm.svg"
+              class="item-forecast-img"
+            />
+            <h5 class="item-forcast-tempurature">29&deg;C</h5>
+          </div>
+          <div class="item-forecast">
+            <h5 class="item-forecast-date txt-normal">05 Aug</h5>
+            <img
+              src="assets/weather/thunderstorm.svg"
+              class="item-forecast-img"
+            />
+            <h5 class="item-forcast-tempurature">29&deg;C</h5>
+          </div>
+          <div class="item-forecast">
+            <h5 class="item-forecast-date txt-normal">05 Aug</h5>
+            <img
+              src="assets/weather/thunderstorm.svg"
+              class="item-forecast-img"
+            />
+            <h5 class="item-forcast-tempurature">29&deg;C</h5>
+          </div>
+          <div class="item-forecast">
+            <h5 class="item-forecast-date txt-normal">05 Aug</h5>
+            <img
+              src="assets/weather/thunderstorm.svg"
+              class="item-forecast-img"
+            />
+            <h5 class="item-forcast-tempurature">29&deg;C</h5>
+          </div>
+        </div>
+      </section>
+
+      <section class="search-region section-message">
+        <img src="assets/message/search-city.png" />
+        <div>
+          <h1>Search Region</h1>
+          <h4 class="txt-normal">Whats the weather looking like today</h4>
+        </div>
+      </section>
+
+      <section class="not-found section-message" style="display: none">
+        <img src="assets/message/not-found.png" />
+        <div>
+          <h1>Search Region</h1>
+          <h4 class="txt-normal">Whats the weather looking like today</h4>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
